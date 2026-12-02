@@ -1,5 +1,5 @@
 
-# 🚀 Reici Eduardo Testa Pandini
+# 🚀 Reici Eduardo Testa Pandini 
 
 🎓 **Estudante de Técnico em Desenvolvimento de Sistemas** (SENAI) | *(2026–2027)*  
 🎓 **Aprendizagem Industrial em Desenvolvimento de Sistemas de Informação** (SENAI / Contratado pela **Seara Alimentos**) | *(2026)*  
