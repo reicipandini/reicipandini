@@ -56,7 +56,7 @@ Estudante apaixonado por tecnologia, programação e inovação industrial. Poss
 📧 **Email:** reicipandinii@gmail.com    
 💼 **GitHub:** [reicipandini](https://github.com/reicipandini)  
 📱 **Instagram:** [@reiicipandinii](https://instagram.com/reiicipandinii)  
-🧑‍🏫 **Whatsapp** +55 (49) 92002-2941
+🧑‍🏫 **Whatsapp** +55 (49) 92002-2941   
 🧑‍🏭 **Linkedin** [reicipandini](https://www.linkedin.com/in/reici-pandinii/)
 ---
 
